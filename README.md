@@ -1,0 +1,18 @@
+# Reydelmambo17 Tap
+
+## How do I install these formulae?
+
+`brew install reydelmambo17/tap/<formula>`
+
+Or `brew tap reydelmambo17/tap` and then `brew install <formula>`.
+
+Or, in a `brew bundle` `Brewfile`:
+
+```ruby
+tap "reydelmambo17/tap"
+brew "<formula>"
+```
+
+## Documentation
+
+`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
